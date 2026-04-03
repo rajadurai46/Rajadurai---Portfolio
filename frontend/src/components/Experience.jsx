@@ -121,16 +121,6 @@ const Experience = () => {
       ],
     },
     {
-      date: "Aug 2023 – Feb 2025",
-      position: "Assistant Business Manager",
-      company: "Shriram Finance Limited",
-      companylink: "https://www.shriramfinance.in",
-      place: "Madurai, Tamil Nadu",
-      desc:
-        "Managed business operations including collections and recovery, led teams to achieve monthly targets, and strengthened customer relationships.",
-      skills: ["Leadership", "CRM", "Negotiation", "Collections"],
-    },
-    {
       date: "Apr 2021 – Jul 2022",
       position: "Process Associate",
       company: "Solartis Technology Services Pvt Ltd",

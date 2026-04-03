@@ -86,30 +86,24 @@ const SkillCard = ({ icon, name, level, percent, duration }) => (
 /* Skill Data */
 const skills = {
   frontend: [
-    { name: "HTML5", icon: <FaHtml5 className="text-orange-600" />, level: "Expert", percent: "95%", duration: 2.5 },
-    { name: "CSS3", icon: <FaCss3 className="text-sky-500" />, level: "Expert", percent: "90%", duration: 3 },
-    { name: "Tailwind CSS", icon: <RiTailwindCssFill className="text-sky-400" />, level: "Advanced", percent: "90%", duration: 4 },
-    { name: "JavaScript", icon: <SiJavascript className="text-yellow-500" />, level: "Advanced", percent: "88%", duration: 2 },
+    { name: "HTML5", icon: <FaHtml5 className="text-orange-600" />, level: "Expert", percent: "85%", duration: 2.5 },
+    { name: "CSS3", icon: <FaCss3 className="text-sky-500" />, level: "Expert", percent: "70%", duration: 3 },
+    { name: "JavaScript", icon: <SiJavascript className="text-yellow-500" />, level: "Advanced", percent: "90%", duration: 2 },
     { name: "React", icon: <FaReact className="text-sky-600" />, level: "Advanced", percent: "90%", duration: 5 },
-    { name: "Redux", icon: <SiRedux className="text-purple-600" />, level: "Intermediate", percent: "75%", duration: 4 },
+    { name: "Redux", icon: <SiRedux className="text-purple-600" />, level: "Intermediate", percent: "70%", duration: 4 },
   ],
   backend: [
-    { name: "Java", icon: <FaJava className="text-red-500" />, level: "Expert", percent: "75%", duration: 3 },
-    { name: "Spring Boot", icon: <SiSpringboot className="text-green-600" />, level: "Expert", percent: "70%", duration: 4 },
+    { name: "Java", icon: <FaJava className="text-red-500" />, level: "Expert", percent: "85%", duration: 3 },
+    { name: "Spring Boot", icon: <SiSpringboot className="text-green-600" />, level: "Expert", percent: "80%", duration: 4 },
     { name: "Node.js", icon: <FaNodeJs className="text-green-500" />, level: "Expert", percent: "85%", duration: 3.5 },
-    { name: "Express.js", icon: <SiExpress />, level: "Expert", percent: "80%", duration: 4 },
+    { name: "Express.js", icon: <SiExpress />, level: "Expert", percent: "85%", duration: 4 },
   ],
   database: [
-    { name: "MySQL", icon: <SiMysql className="text-blue-600" />, level: "Advanced", percent: "75%", duration: 5 },
-    { name: "MongoDB", icon: <SiMongodb className="text-green-500" />, level: "Intermediate", percent: "85%", duration: 4.5 },
-  ],
-  devops: [
-    { name: "Docker", icon: <FaDocker className="text-blue-500" />, level: "Intermediate", percent: "70%", duration: 3 },
-    { name: "Kubernetes", icon: <SiKubernetes className="text-blue-400" />, level: "Beginner", percent: "60%", duration: 5 },
+    { name: "MySQL", icon: <SiMysql className="text-blue-600" />, level: "Advanced", percent: "85%", duration: 5 },
+    { name: "MongoDB", icon: <SiMongodb className="text-green-500" />, level: "Intermediate", percent: "80%", duration: 4.5 },
   ],
   tools: [
-    { name: "Postman", icon: <SiPostman className="text-orange-500" />, level: "Advanced", percent: "85%", duration: 3 },
-    { name: "Git", icon: <FaGitAlt className="text-red-600" />, level: "Advanced", percent: "90%", duration: 4 },
+    { name: "Postman", icon: <SiPostman className="text-orange-500" />, level: "Advanced", percent: "90%", duration: 3 },
     { name: "GitHub", icon: <FaGithub />, level: "Advanced", percent: "90%", duration: 4.5 },
   ],
 };
